@@ -12,3 +12,6 @@
 - [hive-driver Docs: Getting started](https://github.com/lenchv/hive-driver/blob/master/docs/readme.md)
 
 
+# Trino
+## Enterprise Support vendor
+- [Starburst](https://www.starburst.io/)
