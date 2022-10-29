@@ -1,3 +1,4 @@
+# Hive
 - mysql as default inline db engine 
 
 ## Beeline
@@ -9,3 +10,5 @@
 
 ## Reference
 - [hive-driver Docs: Getting started](https://github.com/lenchv/hive-driver/blob/master/docs/readme.md)
+
+
