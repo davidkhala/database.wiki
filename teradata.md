@@ -12,4 +12,5 @@ A free version
 For Cloud Host
 - Minimum hardware requirement: 4 vCPUs and 8GB of RAM, 70GB disk
 - VBox is First citizen for Vantage Express. VirtualBox is required as yet-another-layer of Virtualization in aws, azure and gcp
+- [Start VM detach]()
 
