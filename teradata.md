@@ -8,4 +8,5 @@ A free version
 - The database is configured to autostart with the VM. You can connect to DB immediate after VM up.
 - This OVA cannot be loaded into VMWare
 - First citizen: for Vantage Express, even for those cloud hosting such as aws, az, gcp, VirtualBox is required as yet-another-layer of Virtualization.
-
+- Minimum hardware requirement  
+  - 4 vCPUs and 8GB of RAM, 70GB disk
