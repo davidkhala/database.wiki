@@ -7,7 +7,7 @@ A free version
 - The default DB user `dbc` with password `dbc`
 - The database is configured to autostart with the VM. You can connect to DB immediate after VM up.
 - This OVA cannot be loaded into VMWare
-
+- vbox port forward: 4422 -> 22, 1025 -> 1025
 
 For Cloud Host
 - Minimum hardware requirement: 4 vCPUs and 8GB of RAM, 70GB disk
