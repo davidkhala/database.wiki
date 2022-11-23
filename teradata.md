@@ -10,6 +10,7 @@ A free version
 - vbox port forward: 4422 -> 22, 1025 -> 1025
 
 For Cloud Host
+- AWS doesn't support nested virtualization, you have to use Bare Mental shape in AWS to run Vantage Express
 - Minimum hardware requirement: 4 vCPUs and 8GB of RAM, 70GB disk
 - VBox is First citizen for Vantage Express. VirtualBox is required as yet-another-layer of Virtualization in aws, azure and gcp
 - [Start VM detach]()
