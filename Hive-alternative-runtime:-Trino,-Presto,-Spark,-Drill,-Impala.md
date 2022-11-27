@@ -2,6 +2,8 @@
 
 Trino reuses all of these components (storage, metastore, data organization specification) in Hive architecture except for the runtime.
 
+This is the same approach most compute engines take when dealing with data in object stores, specifically, Trino, Spark, Drill, and Impala
+
 ![image](https://user-images.githubusercontent.com/7227589/204124866-5acc62c0-406d-4c6e-9111-183386e06bca.png)
 
 
