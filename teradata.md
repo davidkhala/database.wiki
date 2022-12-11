@@ -9,7 +9,7 @@ A free version
 - The database is configured to autostart with the VM. You can connect to DB immediate after VM up.
 - This OVA cannot be loaded into VMWare
 - vbox port forward: 4422 -> 22, 1025 -> 1025
-- If the host is using Docker network interface, it will conflict with VBox interface, making it not accessible.
+- If the host is using Docker network interface, it will conflict with VBox interface, making Teradata VM not accessible.
 
 For Cloud Host
 - AWS doesn't support nested virtualization, you have to use Bare Mental shape in AWS to run Vantage Express
