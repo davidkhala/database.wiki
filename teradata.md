@@ -3,6 +3,9 @@
 # Scripts, Run Files, Macros, and Stored Procedures
 Depending on where they are stored and how they are executed, files that contain a user’s BTEQ commands and Teradata SQL statements are called scripts, run files, macros, or stored procedures.
 
+Counterparts
+- PL/SQL
+
 ## Script (input stream file)
 - A disk file contained in `SYSIN` file on mainframe-attached system
 - It contains query that produces a standard report or display, which has been thoroughly tested
