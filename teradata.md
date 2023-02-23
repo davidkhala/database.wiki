@@ -11,9 +11,14 @@ Depending on where they are stored and how they are executed, files that contain
 - A disk file containing query can be used repeatedly.
 
 ## Stored Procedures
-
+- A file that is created, compiled and stored on Teradata
+- Is executed in response to SQL `CALL` statement.
+- Either externally or internally
 ## Macro
-
+- Act as a sort of polymorphic (parameterized) view
+- A file that is created and stored on Teradata
+- Is executed in response to SQL `EXECUTE` statement.
+- Use case similar to Run file
 # Basic Teradata Query (BTEQ)
 - It is a command-driven utility, used to run any DML statement, DDL statement, create Macros, and stored procedures.
 - BTEQ utility is used in both batch and user-interactive mode.
