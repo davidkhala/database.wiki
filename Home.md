@@ -8,5 +8,3 @@ In the world of data in general, schema is the definition of the data.
 - For events or API return results, schema speaks about fields and types.
 - For files, schema is about headers, delimiters.
 
-# Reference
-- [syntax for Oracle, Teradata, Informatica, Tableu](https://forgetcode.com/Teradata/3019/Macro)
