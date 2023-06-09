@@ -1,5 +1,6 @@
 # Hierarchical Database
 - Only allow each child to have one parent
+- same tree structure like file system
 ## Network Database
 The network database model was a progression from the [hierarchical database](https://mariadb.com/kb/en/understanding-the-hierarchical-database-model/).
 - This model allows each child to have multiple parents
@@ -10,7 +11,11 @@ Cons
 - Difficult to implement and maintain
 - although more flexible than the hierarchical model, it still has flexibility problems
 - The programmer still has to understand the data structure well in order to make the model efficient.
-## Implementation vendors
+
+Implementation vendors
 - Integrated Data Store (IDS)
 - Integrated Database Management System(IDMS)
 - Raima Database Manager
+
+## Graph database
+![image](https://github.com/davidkhala/databases/assets/7227589/d10fa773-77e9-4b7b-8055-6f28521d1f03)
