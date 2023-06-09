@@ -10,3 +10,7 @@ Cons
 - Difficult to implement and maintain
 - although more flexible than the hierarchical model, it still has flexibility problems
 - The programmer still has to understand the data structure well in order to make the model efficient.
+## Implementation vendors
+- Integrated Data Store (IDS)
+- Integrated Database Management System(IDMS)
+- Raima Database Manager
