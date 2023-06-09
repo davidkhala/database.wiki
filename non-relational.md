@@ -5,3 +5,7 @@ The network database model was a progression from the [hierarchical database](ht
 - This model allows each child to have multiple parents
 
 ![image](https://github.com/davidkhala/databases/assets/7227589/9ad0a9d8-b297-454a-8d7a-3dc80fb9b2d0)
+Cons
+- Difficult to implement and maintain
+- although more flexible than the hierarchical model, it still has flexibility problems
+- The programmer still has to understand the data structure well in order to make the model efficient.
