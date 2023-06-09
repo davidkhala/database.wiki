@@ -9,7 +9,7 @@ The network database model was a progression from the [hierarchical database](ht
 
 Cons
 - Difficult to implement and maintain
-- although more flexible than the hierarchical model, it still has flexibility problems
+- Although more flexible than the hierarchical model, it still has flexibility problems after data is populated
 - The programmer still has to understand the data structure well in order to make the model efficient.
 
 Implementation vendors
