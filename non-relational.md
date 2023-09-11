@@ -19,6 +19,7 @@ Implementation vendors
 ## Graph database
 ![image](https://github.com/davidkhala/databases/assets/7227589/d10fa773-77e9-4b7b-8055-6f28521d1f03)
 ### Graph Query Language
+[Ref](https://ts2.space/en/a-deep-dive-into-graph-query-languages-cypher-gremlin-and-sparql/)
 #### Cypher
 - Developed by Neo4j
 - Expressive syntax that closely resembles natural language makes it easy to read
@@ -36,7 +37,7 @@ Implementation vendors
   - JanusGraph.
   - Gremlin-server
 #### SPARQL
-[Ref](https://ts2.space/en/a-deep-dive-into-graph-query-languages-cypher-gremlin-and-sparql/)
+
 - a declarative graph query language
 - developed by the World Wide Web Consortium (W3C) as a standard for querying RDF (Resource Description Framework) data. 
   - RDF is a data model that is used to represent information on the web
