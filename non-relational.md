@@ -18,3 +18,32 @@ Implementation vendors
 
 ## Graph database
 ![image](https://github.com/davidkhala/databases/assets/7227589/d10fa773-77e9-4b7b-8055-6f28521d1f03)
+### Graph Query Language
+#### Cypher
+- Developed by Neo4j
+- Expressive syntax that closely resembles natural language makes it easy to read
+- Providers
+  - SAP HANA Graph
+  - RedisGraph
+
+#### Apache Gremlin
+- Imperative
+- More powerful and flexible than Cypher
+- Often compared to SQL in terms of its expressiveness and versatility
+- Providers
+  - Amazon Neptune
+  - Azure Cosmos DB
+  - JanusGraph.
+  - Gremlin-server
+#### SPARQL
+[Ref](https://ts2.space/en/a-deep-dive-into-graph-query-languages-cypher-gremlin-and-sparql/)
+- a declarative graph query language
+- developed by the World Wide Web Consortium (W3C) as a standard for querying RDF (Resource Description Framework) data. 
+  - RDF is a data model that is used to represent information on the web
+- particularly well-suited for querying linked data and semantic web applications. 
+- Providers: RDF stores
+  - Virtuoso
+  - Stardog
+  - GraphDB
+  - Neo4j
+  - Amazon Neptune.
