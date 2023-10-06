@@ -6,5 +6,5 @@ https://wiki.postgresql.org/wiki/Bucardo
 
 [EDB replication products](https://www.enterprisedb.com/products/replication)
 1. EPRS [EDB Replication Server](https://www.enterprisedb.com/docs/eprs/latest/)
-  - https://www.enterprisedb.com/docs/eprs/latest/06_mmr_operation/
-  - Asynchronous replication
+    - https://www.enterprisedb.com/docs/eprs/latest/06_mmr_operation/
+    - Asynchronous replication
