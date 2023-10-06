@@ -4,6 +4,7 @@ https://wiki.postgresql.org/wiki/Bucardo
 - ref: https://developer.ibm.com/tutorials/configure-postgresql-active-active-replication-bucardo/
 - Asynchronous master-master replication, row-based, using triggers and customized conflict resolution
 
-EPRS [EDB Replication Server](https://www.enterprisedb.com/docs/eprs/latest/)
-- https://www.enterprisedb.com/docs/eprs/latest/06_mmr_operation/
-- Asynchronous replication
+[EDB replication products](https://www.enterprisedb.com/products/replication)
+1. EPRS [EDB Replication Server](https://www.enterprisedb.com/docs/eprs/latest/)
+  - https://www.enterprisedb.com/docs/eprs/latest/06_mmr_operation/
+  - Asynchronous replication
