@@ -4,7 +4,7 @@
 - ref: https://developer.ibm.com/tutorials/configure-postgresql-active-active-replication-bucardo/
 - Asynchronous master-master replication, row-based, using triggers and customized conflict resolution
 
-Spock
+[Spock](https://github.com/pgEdge/spock)
 - ref: https://www.redhat.com/architect/postgresql-multiactive-database
 - by pgEdge.com
 
