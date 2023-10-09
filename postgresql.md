@@ -6,6 +6,7 @@
 
 Spock
 - ref: https://www.redhat.com/architect/postgresql-multiactive-database
+- by pgEdge.com
 
 
 [EDB replication products](https://www.enterprisedb.com/products/replication)
