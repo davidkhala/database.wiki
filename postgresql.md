@@ -1,8 +1,12 @@
 
 ## Setup Active-Active
-https://wiki.postgresql.org/wiki/Bucardo
+[Bucardo](https://wiki.postgresql.org/wiki/Bucardo)
 - ref: https://developer.ibm.com/tutorials/configure-postgresql-active-active-replication-bucardo/
 - Asynchronous master-master replication, row-based, using triggers and customized conflict resolution
+
+Spock
+- ref: https://www.redhat.com/architect/postgresql-multiactive-database
+
 
 [EDB replication products](https://www.enterprisedb.com/products/replication)
 1. EPRS [EDB Replication Server](https://www.enterprisedb.com/docs/eprs/latest/)
