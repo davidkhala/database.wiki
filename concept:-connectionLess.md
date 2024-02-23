@@ -1,0 +1,8 @@
+# ConnectionLess
+
+[From planetscale community discussion](https://github.com/planetscale/discussion/discussions/535#discussioncomment-6981422)
+> For example, with PlanetScale/Supabase/Fauna, you can consider them "connectionless" - connecting pooling isn't an issue, as database queries are made over HTTP! They provide a database as an API.
+
+The main advantage of our [database-js](https://github.com/planetscale/database-js) driver is that it can be used in serverless environments that don't allow traditional database connections.
+
+The data revolution along with serverless app revolution, is **ConnectionLess**
