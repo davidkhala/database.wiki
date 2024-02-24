@@ -12,4 +12,5 @@ Free tier
 - python
 - golang
 - js
+  - `npm @davidkhala/fauna`
 - .net
