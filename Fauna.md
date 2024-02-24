@@ -1,0 +1,4 @@
+A distributed relational database with a document data model and delivered globally as a cloud API.
+# Design
+An intuitive database language inspired by TypeScript supports relational features such as foreign keys, views, and joins and combines the ability to express queries and functional business logic in transactions that are strongly consistent across multiple regions. 
+- Never worry about database provisioning, scaling, sharding, or replication again.
