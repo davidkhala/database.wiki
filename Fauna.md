@@ -6,3 +6,8 @@ An intuitive database language inspired by TypeScript supports relational featur
 # Tier
 Free tier
 - Only provide US / Europe as `Region Group` option
+# Connect
+## Driver 
+- python
+- golang
+- js
