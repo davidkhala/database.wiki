@@ -6,3 +6,9 @@
 The main advantage of our [database-js](https://github.com/planetscale/database-js) driver is that it can be used in serverless environments that don't allow traditional database connections.
 
 The data revolution along with serverless app revolution, is **ConnectionLess**
+
+[PlanetScale](https://github.com/davidkhala/databases/wiki/MySQL-compatibles#planetscale)
+
+[Supabase]
+
+[Fauna](./Fauna)
