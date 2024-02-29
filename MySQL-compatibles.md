@@ -1,5 +1,6 @@
 # planetscale
 [DB rank](https://db-engines.com/en/ranking): 141 (Feb 2024)
+- Free databases sleep after 7 days without any activity.
 
 # MariaDB
 [DB rank](https://db-engines.com/en/ranking): 13 (Feb 2024)
