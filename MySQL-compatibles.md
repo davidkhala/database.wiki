@@ -1,6 +1,11 @@
 # planetscale
 [DB rank](https://db-engines.com/en/ranking): 141 (Feb 2024)
-- Free databases sleep after 7 days without any activity.
+# No free tier (2024 Mar)
+[Our Hobby plan will be retired on April 8th, 2024.](https://planetscale.com/blog/planetscale-forever)
+- minimum shape in singapore: $47 / month
+
+
+
 
 # MariaDB
 [DB rank](https://db-engines.com/en/ranking): 13 (Feb 2024)
