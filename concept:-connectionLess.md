@@ -14,3 +14,5 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 [Fauna](./Fauna)
 
 [NeonDB]
+
+[A list of software that turns your database into a REST/GraphQL API](https://github.com/dbohdan/automatic-api)
