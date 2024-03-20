@@ -10,4 +10,4 @@ Generally to perform administrative operations by executing SQL statements.(DDL 
 Calculate and return a value. 
 - A function always returns a value explicitly by specifying an expression.
 - Your output needs to include a value for every input row or every group. e.g. `SELECT MyFunction(col1) FROM table1;`
-
+- In a UDF, you can use SQL to execute queries only (not DML or DDL statements).
