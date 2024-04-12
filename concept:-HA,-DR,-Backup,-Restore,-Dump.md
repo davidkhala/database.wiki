@@ -1,4 +1,2 @@
-
-# Dump
-Given most database have native backup support. Why we still need dump
-- The backup is managed in cloud without accessibility and flexibility to customize backup lifecycle. 
+migrated to 
+https://github.com/davidkhala/As-Architect/tree/main/concepts/tech/hadr
