@@ -3,4 +3,4 @@ northflank.com
 
 SingleStoreDB
 - Proprietary, cloud-native database 
-- designed for data-intensive applications
+- designed for data-intensive applications, [HTAP](https://en.wikipedia.org/wiki/HTAP) workloads
