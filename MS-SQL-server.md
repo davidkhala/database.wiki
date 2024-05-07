@@ -6,4 +6,4 @@
 - Extended support includes only security updates.
 
 # legacy download
-[blog:2017 install guide](https://blog.sqlauthority.com/2017/12/22/download-install-sql-server-2017-developer-edition-free/)
+[blog: 2017 install guide](https://blog.sqlauthority.com/2017/12/22/download-install-sql-server-2017-developer-edition-free/)
