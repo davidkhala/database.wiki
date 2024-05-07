@@ -6,4 +6,4 @@
 - Extended support includes only security updates.
 
 # legacy download
-[2017 developer](https://download.microsoft.com/download/5/A/7/5A7065A2-C81C-4A31-9972-8A31AC9388C1/SQLServer2017-SSEI-Dev.exe)
+[blog:2017 install guide](https://blog.sqlauthority.com/2017/12/22/download-install-sql-server-2017-developer-edition-free/)
