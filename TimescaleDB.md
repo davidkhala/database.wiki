@@ -1,0 +1,3 @@
+- make SQL scalable for time-series data
+- a PostgreSQL extension
+- providing automatic partitioning across time and space (partitioning key)
