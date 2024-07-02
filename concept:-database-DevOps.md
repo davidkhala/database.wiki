@@ -15,4 +15,7 @@ simplify your approach to database change, accelerate the database deployment pr
   - always latest production (real) with automatically masked data.
   - tool: https://www.delphix.com/
 - Data persistence in continuous deployment(CD)
-- 
+
+
+# Ref
+https://www.liquibase.com/resources/guides/database-devops
