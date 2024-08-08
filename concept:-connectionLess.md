@@ -19,3 +19,4 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 
 # Azure Cosmos
 - https://learn.microsoft.com/en-us/rest/api/cosmos-db/cosmosdb-resource-uri-syntax-for-rest
+- https://learn.microsoft.com/en-us/javascript/api/overview/azure/cosmos-readme?view=azure-node-latest
