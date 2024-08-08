@@ -16,3 +16,6 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 [NeonDB](./postgres-compatibles#neon-database)
 
 [A list of software that turns your database into a REST/GraphQL API](https://github.com/dbohdan/automatic-api)
+
+# Azure Cosmos
+- https://learn.microsoft.com/en-us/rest/api/cosmos-db/cosmosdb-resource-uri-syntax-for-rest
