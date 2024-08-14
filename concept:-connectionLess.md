@@ -17,6 +17,8 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 
 [A list of software that turns your database into a REST/GraphQL API](https://github.com/dbohdan/automatic-api)
 
-# Azure Cosmos
+## MongoDB
+- [MongoDB Atlas Data API announcement](https://www.mongodb.com/blog/post/atlas-data-api-generally-available-connectionless-data-access-over-https)
+## Azure Cosmos
 - https://learn.microsoft.com/en-us/rest/api/cosmos-db/cosmosdb-resource-uri-syntax-for-rest
 - https://learn.microsoft.com/en-us/javascript/api/overview/azure/cosmos-readme?view=azure-node-latest
