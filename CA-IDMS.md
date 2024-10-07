@@ -1,4 +1,4 @@
-# CA IDMS
+
 A powerful database engine that provides both network and relational access
 
 # Footprint
