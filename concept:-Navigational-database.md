@@ -2,6 +2,24 @@
 # Hierarchical Database
 - Only allow each child to have one parent
 - same tree structure like file system
+
+## Vendor
+[CA IDMS](https://github.com/davidkhala/database/wiki/CA-IDMS)
+
+### Cullinet
+
+### IBM IMS
+
+
+### Oracle CODASYL DBMS
+[Introduction](https://www.oracle.com/technetwork/database/database-technologies/rdb/dbms-131998.pdf)
+
+Partner
+- [Connx DB adapter](https://www.connx-net.com/wp-content/uploads/2020/03/2018-10-corporate-fs-connx-codasyl-dbms-web.pdf)
+
+
+
+
 # Network Database
 The network database model was a progression from the [hierarchical database](https://mariadb.com/kb/en/understanding-the-hierarchical-database-model/).
 - This model allows each child to have multiple parents
