@@ -15,10 +15,9 @@ Cons
 
 ## Vendor
 - [CA IDMS](https://github.com/davidkhala/database/wiki/CA-IDMS)
-- Cullinet
 - [IBM IMS](https://github.com/davidkhala/IBM/wiki/IMS)
 - [Oracle CODASYL DBMS](https://github.com/davidkhala/oracle/wiki/CODASYL-DBMS)
-- Integrated Data Store (IDS)
+- [IDS](https://github.com/davidkhala/database/wiki/GE-IDS)
 - Raima Database Manager
 
 # Graph database
