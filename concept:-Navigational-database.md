@@ -1,7 +1,8 @@
+
 # Hierarchical Database
 - Only allow each child to have one parent
 - same tree structure like file system
-## Network Database
+# Network Database
 The network database model was a progression from the [hierarchical database](https://mariadb.com/kb/en/understanding-the-hierarchical-database-model/).
 - This model allows each child to have multiple parents
 ![image](https://github.com/davidkhala/databases/assets/7227589/9ad0a9d8-b297-454a-8d7a-3dc80fb9b2d0)
@@ -16,18 +17,18 @@ Implementation vendors
 - Integrated Database Management System(IDMS)
 - Raima Database Manager
 
-## Graph database
+# Graph database
 ![image](https://github.com/davidkhala/databases/assets/7227589/d10fa773-77e9-4b7b-8055-6f28521d1f03)
-### Graph Query Language
+## Graph Query Language
 [Ref](https://ts2.space/en/a-deep-dive-into-graph-query-languages-cypher-gremlin-and-sparql/)
-#### Cypher
+### Cypher
 - Developed by Neo4j
 - Expressive syntax that closely resembles natural language makes it easy to read
 - Providers
   - SAP HANA Graph
   - RedisGraph
 
-#### Apache Gremlin
+### Apache Gremlin
 - Imperative
 - More powerful and flexible than Cypher
 - Often compared to SQL in terms of its expressiveness and versatility
@@ -36,7 +37,7 @@ Implementation vendors
   - Azure Cosmos DB
   - JanusGraph.
   - Gremlin-server
-#### SPARQL
+### SPARQL
 
 - a declarative graph query language
 - developed by the World Wide Web Consortium (W3C) as a standard for querying RDF (Resource Description Framework) data. 
