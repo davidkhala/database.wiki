@@ -3,23 +3,6 @@
 - Only allow each child to have one parent
 - same tree structure like file system
 
-## Vendor
-[CA IDMS](https://github.com/davidkhala/database/wiki/CA-IDMS)
-
-### Cullinet
-
-### IBM IMS
-
-
-### Oracle CODASYL DBMS
-[Introduction](https://www.oracle.com/technetwork/database/database-technologies/rdb/dbms-131998.pdf)
-
-Partner
-- [Connx DB adapter](https://www.connx-net.com/wp-content/uploads/2020/03/2018-10-corporate-fs-connx-codasyl-dbms-web.pdf)
-
-
-
-
 # Network Database
 The network database model was a progression from the [hierarchical database](https://mariadb.com/kb/en/understanding-the-hierarchical-database-model/).
 - This model allows each child to have multiple parents
@@ -30,9 +13,12 @@ Cons
 - Although more flexible than the hierarchical model, it still has flexibility problems after data is populated
 - The programmer still has to understand the data structure well in order to make the model efficient.
 
-Implementation vendors
+## Vendor
+- [CA IDMS](https://github.com/davidkhala/database/wiki/CA-IDMS)
+- Cullinet
+- [IBM IMS](https://github.com/davidkhala/IBM/wiki/IMS)
+- [Oracle CODASYL DBMS](https://github.com/davidkhala/oracle/wiki/CODASYL-DBMS)
 - Integrated Data Store (IDS)
-- Integrated Database Management System(IDMS)
 - Raima Database Manager
 
 # Graph database
