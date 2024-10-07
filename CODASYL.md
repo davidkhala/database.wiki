@@ -1,4 +1,6 @@
 # Conference on Data System Language
+It played important role in IT industry of 1960-1980
+
 
 # Vendor 
 
