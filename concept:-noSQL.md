@@ -10,7 +10,11 @@ Riak
   - LevelDB
 - [open source](https://github.com/basho) in 2017
 
-Project Voldemort, Redis, and the newer Aerospike
+[Redis](https://github.com/davidkhala/database/wiki/Redis)
+
+[Aerospike](https://aerospike.com/)
+
+Project Voldemort
 
 # Column-family stores
 # Document stores
