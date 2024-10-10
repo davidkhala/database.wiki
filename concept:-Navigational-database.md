@@ -49,8 +49,16 @@ Cons
   - RDF is a data model that is used to represent information on the web
 - particularly well-suited for querying linked data and semantic web applications. 
 - Providers: RDF stores
-  - Virtuoso
+  - [Virtuoso](https://github.com/davidkhala/database/wiki/virtuoso)
   - Stardog
   - GraphDB
-  - Neo4j
-  - Amazon Neptune.
+  - [Neo4j](https://github.com/davidkhala/database/wiki/Neo4j)
+  - Amazon Neptune
+
+## Other Vendor
+- AllegroGraph
+- Dex
+- FlockDB
+- InfiniteGraph
+- OrientDB
+- Sones
