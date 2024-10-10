@@ -12,4 +12,4 @@ The process that database modellers go through to minimize database redundancy a
 **Join BOMB**: Relational Databases are quite anti-relational; they are less relational than graph databases
 ![](https://static.packt-cdn.com/products/9781786466143/graphics/cf8f1154-9b0f-4b65-b680-ca4fa1007fa1.png)
 
-Immutable schema requirement is too rigid for agile way of developing software
+**Immutable schema** requirement is too rigid for agile way of developing software
