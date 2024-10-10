@@ -9,7 +9,8 @@ The network database model was a progression from the [hierarchical database](ht
 ![image](https://github.com/davidkhala/databases/assets/7227589/9ad0a9d8-b297-454a-8d7a-3dc80fb9b2d0)
 
 Cons
-- Difficult to implement and maintain
+- The lack of a declarative query mechanism for navigational database management systems. 
+  - The user would have to tell the database what to do instead of just being able to ask a question and having the database provide the answer.
 - Although more flexible than the hierarchical model, it still has flexibility problems after data is populated
 - The programmer still has to understand the data structure well in order to make the model efficient.
 
