@@ -34,7 +34,7 @@ Vendor
 Vendor
 - [MongoDB](https://github.com/davidkhala/database/wiki/Mongo)
 - [Apache CouchDB](https://github.com/davidkhala/couchdb-cluster)
-- MarkLogic
+- [MarkLogic](https://github.com/davidkhala/database/wiki/MarkLogic)
 - Virtuoso
 
 # [Graph databases](https://github.com/davidkhala/databases/wiki/concept:-Graph-database)
