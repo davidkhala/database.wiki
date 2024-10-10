@@ -8,3 +8,8 @@ The process that database modellers go through to minimize database redundancy a
 - Create the need to join these tables back together at query time. 
 - Depending on the cardinality of the relationship between these different tables (1:many, many:1, and many:many), this introduce **join table**, which links together two tables that would normally have a many:many cardinality.
 
+# Drawback
+**Join BOMB**: Relational Databases are quite anti-relational; they are less relational than graph databases
+![](https://static.packt-cdn.com/products/9781786466143/graphics/cf8f1154-9b0f-4b65-b680-ca4fa1007fa1.png)
+
+Immutable schema requirement is too rigid for agile way of developing software
