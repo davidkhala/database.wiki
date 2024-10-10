@@ -14,9 +14,27 @@ Riak
 
 [Aerospike](https://aerospike.com/)
 
-Project Voldemort
-
 # Column-family stores
+A very wide, sparsely populated table structure
+- It includes a number of families of columns that specify the keys for this particular table structure.
+- Journey is started from BigTable paper in 2006 at the *Operating Systems Design and Implementation (OSDI)*
+
+Use cases
+- In many cases, these systems are combined with **batch-oriented** systems that use **Map/Reduce** as the processing model for advanced querying
+- Like Document store with table schema
+
+Vendor
+- GCP BigTable
+- Apache Cassandra 
+- HBase
 # Document stores
+- Document can be an **XML**, JSON, YAML, **LibreOffice/MS 365**
+- Document is stored and retrieved in a schema-less fashion
+
+Vendor
+- [MongoDB](https://github.com/davidkhala/database/wiki/Mongo)
+- [Apache CouchDB](https://github.com/davidkhala/couchdb-cluster)
+- MarkLogic
+- Virtuoso
 
 # [Graph databases](https://github.com/davidkhala/databases/wiki/concept:-Graph-database)
