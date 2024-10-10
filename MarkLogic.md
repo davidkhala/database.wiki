@@ -5,5 +5,6 @@ Original designed principal
 It can
 - maintains [ACID](https://en.wikipedia.org/wiki/ACID) consistency for transactions.
 
-Release
-- marketplaces of Amazon Web Services and Azure
+# History
+- In February 2023, MarkLogic was acquired by Progress Software for $355 million.
+
