@@ -37,4 +37,4 @@ Vendor
 - [MarkLogic](https://github.com/davidkhala/database/wiki/MarkLogic)
 - [Virtuoso](https://virtuoso.openlinksw.com)
 
-# [Graph databases](https://github.com/davidkhala/databases/wiki/concept:-Graph-database)
+# [Graph databases](https://github.com/davidkhala/database/wiki/concept:-Navigational-database#graph-database)
