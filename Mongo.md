@@ -5,6 +5,12 @@
 
 
 ## Mongo Atlas
+Unique features compared to license
+- Atlas Search
+- Atlas Data Lake
+- Atlas Online Archive
+
+
 - Managed Mongo DB cluster in multi-cloud(aws,azure,gcp)
 - Since June 2016
 
