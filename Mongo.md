@@ -1,3 +1,5 @@
+## Enterprise Advanced (License)
+
 ## Mongo Compass
 - Work like mysql workbench
 
