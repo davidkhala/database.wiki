@@ -1,1 +1,1 @@
-- is MPP
+- is [MPP](https://github.com/davidkhala/As-Architect/blob/main/concepts/tech/MPP.md)
