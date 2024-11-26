@@ -1,5 +1,5 @@
 a database cursor is a mechanism that enables traversal over the records in a query result
-- 多用于存储过程，**化批为流**
+- 多用于存储过程，**化批为流**，性能优化
 - akin to the programming language concept of **iterator**
 - cursor用于对结果集（批形态）进行流处理
 
