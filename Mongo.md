@@ -1,3 +1,4 @@
+keywords: NoSQL, Developer Data Platform
 ## Enterprise Advanced (License)
 
 ## Mongo Compass
