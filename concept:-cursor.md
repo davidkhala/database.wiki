@@ -1,8 +1,12 @@
 a database cursor is a mechanism that enables traversal over the records in a query result
-- 多用于存储过程
+- 多用于存储过程，**化批为流**
 - akin to the programming language concept of **iterator**
+- cursor用于对结果集（批形态）进行流处理
 
-Why we need it
-> a SQL result is like a **bag**, you get to hold a whole bunch of rows at once, but not any of them individually
 
-> a SQL cursor is like a pair of tweezers (**picker**).  With it, you can reach into the bag and grab a row, and then move onto the next.
+# [和查询结果集对比](https://stackoverflow.com/questions/3861558/what-are-the-benefits-of-using-database-cursor)
+> a SQL result is like a **bag**, you get to hold a whole bunch of rows at once, but not any of them individually. e.g. 
+- downloading an video in one swoop
+
+> a SQL cursor is like a pair of tweezers (**picker**).  With it, you can reach into the bag and grab a row, and then move onto the next. 
+- video streaming
