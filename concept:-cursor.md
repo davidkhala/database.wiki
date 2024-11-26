@@ -10,3 +10,5 @@ a database cursor is a mechanism that enables traversal over the records in a qu
 
 > a SQL cursor is like a pair of tweezers (**picker**).  With it, you can reach into the bag and grab a row, and then move onto the next. 
 - video streaming
+- save you memory
+- less lock for concurrent reads and writes on other rows
