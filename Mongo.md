@@ -1,4 +1,6 @@
 keywords: NoSQL, Developer Data Platform
+
+JSON Relational Duality by BI Connector
 ## Enterprise Advanced (License)
 
 ## Mongo Compass
