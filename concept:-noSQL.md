@@ -1,3 +1,7 @@
+RDBMS are hard to do below functions efficiently in a distributed system
+- Transactions
+- Referential Integrity: Joins
+
 # Key-value stores
 based on Dynamo paper published by Amazon at the *ACM Symposium on Operating Systems Principles*
 
