@@ -7,11 +7,13 @@ JSON Relational Duality by BI Connector
 # Products
 ## Enterprise Advanced (License)
 
-## Mongo Compass
-- Work like mysql workbench
+## Compass
+- Work like mysql workbench, including
+  - Mongosh
+  - Aggregation Builder
+  - **Visual explain Plans**
 
-
-## Mongo Atlas
+## Atlas
 - Managed Mongo DB cluster in multi-cloud(aws,azure,gcp)
 - Since June 2016
 
