@@ -2,6 +2,8 @@ keywords: NoSQL, Developer Data Platform
 
 JSON Relational Duality by BI Connector
 
+- same concepts with RDBMS are Database and Index
+
 # Products
 ## Enterprise Advanced (License)
 
@@ -13,7 +15,7 @@ JSON Relational Duality by BI Connector
 - Managed Mongo DB cluster in multi-cloud(aws,azure,gcp)
 - Since June 2016
 
-### Unique features compared to license
+Unique features compared to license
 - Atlas Search
 - Atlas Data Lake
 - Atlas Online Archive
