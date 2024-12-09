@@ -29,5 +29,6 @@ Easy to build with no training and get wrong
 - Issue can arise too late!
 - Performance impact
 
-DBAs still have tasks with skill required
+DBAs should be trained and certified
+- Unless using Atlas
 
