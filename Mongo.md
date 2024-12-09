@@ -1,6 +1,8 @@
 keywords: NoSQL, Developer Data Platform
 
 JSON Relational Duality by BI Connector
+
+# Products
 ## Enterprise Advanced (License)
 
 ## Mongo Compass
@@ -21,3 +23,11 @@ JSON Relational Duality by BI Connector
 ## Singlestore
 
 ## Azure
+
+# Key concerns
+Easy to build with no training and get wrong
+- Issue can arise too late!
+- Performance impact
+
+DBAs still have tasks with skill required
+
