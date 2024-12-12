@@ -1,0 +1,1 @@
+[Collation specifies how data is sorted and compared in a database](https://database.guide/what-is-collation-in-databases/)
