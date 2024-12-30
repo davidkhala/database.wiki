@@ -6,5 +6,8 @@ A surrogate key is a unique identifier derived from the data itself.
 - It's common for a dimension table to include
 
 # alternate key
-a natural or business key that identifies a specific instance of an entity in the transactional source system
-- e.g. product code or a customer ID.
+aka. business key, natural key
+- identifies a specific instance of an entity in the transactional source system
+- It works similarly but is not primary key
+- It has business meaning
+- e.g. product code, customer ID or employee number
