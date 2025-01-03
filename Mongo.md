@@ -1,8 +1,14 @@
 keywords: NoSQL, Developer Data Platform
 
-JSON Relational Duality by BI Connector
 
-- same concepts with RDBMS are Database and Index
+# Compared to RDBMS
+
+Compatibility
+- JSON Relational Duality by BI Connector
+- Same concepts with RDBMS are Database and Index
+
+Compete
+- [benchmark:PostgreSQL vs. MongoDB for GenAI workload](https://thenewstack.io/benchmarking-postgresql-vs-mongodb-for-genai/)
 
 # Products
 ## Enterprise Advanced (License)
