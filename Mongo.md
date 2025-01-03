@@ -28,6 +28,9 @@ Unique features compared to license
 
 ## Azure
 
+# History
+- multi-document ACID transactions introduced in MongoDB 4.0
+
 # Key concerns
 Easy to build with no training and get wrong
 - Issue can arise too late!
