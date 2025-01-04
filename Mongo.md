@@ -21,6 +21,9 @@ Compete
 Migrate 
 - [Tool](https://www.mongodb.com/zh-cn/docs/relational-migrator/)
   - source:  Oracle, SQL Server, MySQL, PostgreSQL or Sybase ASE
+## NoSQL
+- [compatible DB in cloud](https://www.mongodb.com/resources/compare/compare-documentdb-cosmosdb)
+- [AWS Dynamo](https://www.mongodb.com/resources/compare/mongodb-dynamodb)
 
 ## Time Series
 Compatibility
