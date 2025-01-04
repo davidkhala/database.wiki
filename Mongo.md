@@ -1,5 +1,7 @@
 keywords: NoSQL, Developer Data Platform
 
+> MongoDB allows developers to think of their data similarly to how they structure their code
+
 Atomicity
 - writing and reading with a single document is an atomic operation natively
 - transactions are only needed for multi-document updates that must be atomic
