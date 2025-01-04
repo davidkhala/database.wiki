@@ -7,9 +7,11 @@ Atomicity
 
 ## RDBMS
 Compatibility
+- [SQL to MongoDB Concept Mapping](https://docs.mongodb.com/manual/reference/sql-comparison/)
+  - Query API as alternative for SQL
 - JSON Relational Duality by BI Connector
-- Same concepts with RDBMS are Database and Index
-- Query API as alternative for SQL
+- [SQL to Aggregation Mapping](https://docs.mongodb.com/manual/reference/sql-aggregation-comparison/)
+
 
 Compete
 - [benchmark:PostgreSQL vs. MongoDB for GenAI workload](https://thenewstack.io/benchmarking-postgresql-vs-mongodb-for-genai/)
