@@ -1,12 +1,15 @@
 keywords: NoSQL, Developer Data Platform
 
-
+Atomicity
+- writing and reading with a single document is an atomic operation natively
+- transactions are only needed for multi-document updates that must be atomic
 # Compared to 
 
 ## RDBMS
 Compatibility
 - JSON Relational Duality by BI Connector
 - Same concepts with RDBMS are Database and Index
+- Query API as alternative for SQL
 
 Compete
 - [benchmark:PostgreSQL vs. MongoDB for GenAI workload](https://thenewstack.io/benchmarking-postgresql-vs-mongodb-for-genai/)
