@@ -1,14 +1,19 @@
 keywords: NoSQL, Developer Data Platform
 
 
-# Compared to RDBMS
+# Compared to 
 
+## RDBMS
 Compatibility
 - JSON Relational Duality by BI Connector
 - Same concepts with RDBMS are Database and Index
 
 Compete
 - [benchmark:PostgreSQL vs. MongoDB for GenAI workload](https://thenewstack.io/benchmarking-postgresql-vs-mongodb-for-genai/)
+
+## Time Series
+Compatibility
+> MongoDB offers sharding, columnar compression, densification, deletes, and gap-filling for time series collections.
 
 # Products
 ## Enterprise Advanced (License)
