@@ -40,7 +40,7 @@ Compatibility
 
 ## Atlas
 - Managed Mongo DB cluster in multi-cloud(aws,azure,gcp)
-- Since June 2016
+
 
 Unique features compared to license
 - Atlas Search
@@ -54,6 +54,8 @@ Unique features compared to license
 ## Azure
 
 # History
+- The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
+- In summer of 2016, MongoDB Atlas was announced
 - multi-document ACID transactions introduced in MongoDB 4.0
 
 # Key concerns
