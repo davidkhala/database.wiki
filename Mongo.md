@@ -5,6 +5,8 @@ keywords: NoSQL, Developer Data Platform
 Atomicity
 - writing and reading with a single document is an atomic operation natively
 - transactions are only needed for multi-document updates that must be atomic
+
+Uses GridFS to store larger assets natively
 # Compared to 
 
 ## RDBMS
@@ -24,7 +26,7 @@ Migrate
 ## NoSQL
 - [compatible DB in cloud](https://www.mongodb.com/resources/compare/compare-documentdb-cosmosdb)
 - [AWS Dynamo](https://www.mongodb.com/resources/compare/mongodb-dynamodb)
-
+- Singlestore
 ## Time Series
 Compatibility
 > MongoDB offers sharding, columnar compression, densification, deletes, and gap-filling for time series collections.
@@ -46,12 +48,6 @@ Unique features compared to license
 - Atlas Search
 - Atlas Data Lake
 - Atlas Online Archive
-
-
-# Compatible vendors
-## Singlestore
-
-## Azure
 
 # History
 - The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
