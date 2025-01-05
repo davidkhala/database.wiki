@@ -62,3 +62,7 @@ Easy to build with no training and get wrong
 DBAs should be trained and certified
 - Unless using Atlas
 
+# Partner works
+migration
+- IBP(?) with tooling for community: DynamoDB, Marklogic, CosmosDB, Cassandra to Atlas
+
