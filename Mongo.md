@@ -78,3 +78,6 @@ DBAs should be trained and certified
 migration
 - IBP(?) with tooling for community: DynamoDB, Marklogic, CosmosDB, Cassandra to Atlas
 
+[Industry](https://www.mongodb.com/solutions/industries)
+- 
+
