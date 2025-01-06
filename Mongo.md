@@ -5,7 +5,7 @@ keywords: NoSQL, Developer Data Platform
 Atomicity
 - writing and reading with a single document is an atomic operation natively
 - transactions are only needed for multi-document updates that must be atomic
-
+- [white paper](https://cdn.bfldr.com/2URK6TO/at/79kbxqr6rmp96cvgx3vnhqc/ljybtwsye0gzyeq9z-Embedding-GenAI-with-MongoDB.pdf)
 Uses GridFS to store larger assets natively
 
 AI integrations
