@@ -7,6 +7,10 @@ Atomicity
 - transactions are only needed for multi-document updates that must be atomic
 
 Uses GridFS to store larger assets natively
+
+AI integrations
+- > MongoDB integrates with popular AI frameworks like TensorFlow and PyTorch
+- No built-in GenAI integration like Oracle
 # Compared to 
 
 ## RDBMS
