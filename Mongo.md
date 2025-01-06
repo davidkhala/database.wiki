@@ -12,6 +12,9 @@ AI integrations
 - > MongoDB integrates with popular AI frameworks like TensorFlow and PyTorch
 - No built-in LLM integration like Oracle
   - It only provides [vector search in Atlas](https://www.mongodb.com/products/platform/atlas-vector-search)
+
+![image](https://github.com/user-attachments/assets/1adbcbbc-c2c0-4152-9251-1214c162d82f)
+
 # Compared to 
 
 ## RDBMS
