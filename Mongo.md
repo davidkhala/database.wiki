@@ -55,6 +55,8 @@ Unique features compared to license
 - Atlas Online Archive
 - Atlas Vector Search
   - [playbook](https://www.mongodb.com/developer/products/atlas/semantic-search-mongodb-atlas-vector-search/)
+- Atlas Stream processing
+  - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
 
 # History
 - The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
