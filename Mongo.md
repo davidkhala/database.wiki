@@ -76,10 +76,12 @@ DBAs should be trained and certified
 - Unless using Atlas
 
 # Partner works
+
+
 migration
 - IBP(?) with tooling for community: DynamoDB, Marklogic, CosmosDB, Cassandra to Atlas
 - [modernize towards Atlas](https://www.mongodb.com/solutions/use-cases/modernize)
-
+  - [Briefing video](https://learn.mongodb.com/learn/course/si-architect-mongodb-use-cases/main/mongodb-use-cases?client=partners&page=3)
 [Industry](https://www.mongodb.com/solutions/industries)
 - 
 
