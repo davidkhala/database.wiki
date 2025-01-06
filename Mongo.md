@@ -51,6 +51,7 @@ Compatibility
 ## Atlas
 - Managed Mongo DB cluster in multi-cloud(aws,azure,gcp)
 - The HTAP platform
+![image](https://github.com/user-attachments/assets/df3db7d9-7c2b-4cb1-a18b-9c816fb39e7c)
 
 Unique features compared to license
 - Atlas Search
