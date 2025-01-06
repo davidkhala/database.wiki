@@ -53,6 +53,7 @@ Unique features compared to license
 - Atlas Search
 - Atlas Data Lake
 - Atlas Online Archive
+- Atlas Vector Search
 
 # History
 - The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
