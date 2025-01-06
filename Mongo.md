@@ -54,6 +54,7 @@ Unique features compared to license
 - Atlas Data Lake
 - Atlas Online Archive
 - Atlas Vector Search
+  - [playbook](https://www.mongodb.com/developer/products/atlas/semantic-search-mongodb-atlas-vector-search/)
 
 # History
 - The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
