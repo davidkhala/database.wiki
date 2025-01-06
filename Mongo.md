@@ -10,7 +10,8 @@ Uses GridFS to store larger assets natively
 
 AI integrations
 - > MongoDB integrates with popular AI frameworks like TensorFlow and PyTorch
-- No built-in GenAI integration like Oracle
+- No built-in LLM integration like Oracle
+  - It only provides [vector search in Atlas](https://www.mongodb.com/products/platform/atlas-vector-search)
 # Compared to 
 
 ## RDBMS
