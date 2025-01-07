@@ -40,7 +40,8 @@ Cons
 - Providers
   - Amazon Neptune
   - Azure Cosmos DB
-  - JanusGraph.
+  - JanusGraph
+    - [on IBM Bluemix](https://www.ibm.com/blog/announcement/compose-for-janusgraph-arrives-on-bluemix/)
   - Gremlin-server
 ### SPARQL
 
