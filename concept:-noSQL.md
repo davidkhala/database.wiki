@@ -5,7 +5,7 @@ RDBMS are hard to do below functions efficiently in a distributed system
 Polymorphism
 - aka. schemaless
 - This eliminates the need for maintaining a central system (data) catalog or updating an object-relational mapper (ORM)
-
+- downstream techniques, e.g. SCD types and design, will not be available, [because every dimension is already joined to the fact data](https://www.mongodb.com/community/forums/t/can-i-use-mongo-db-for-star-schema-type-of-data-model/5528/2) in extremely denormalized ways.
 # Key-value stores
 based on Dynamo paper published by Amazon at the *ACM Symposium on Operating Systems Principles*
 
