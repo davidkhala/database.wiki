@@ -8,4 +8,10 @@ On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/
 - You can come in and reactivate the cluster at any point. This might take a few minutes.
 - The cluster will be deleted if there is extended period of inactivity (30 days), and of course, you can can create another free tier cluster at any point
 
- 
+
+## Migrate
+
+### [From MongoDB](https://www.couchbase.com/blog/migrate-from-mongodb-to-couchbase/)
+cli `cbmigrate`
+- [Source in Github](https://github.com/couchbaselabs/cbmigrate/blob/main/cmd/mongo/README.md)
+
