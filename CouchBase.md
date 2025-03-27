@@ -15,3 +15,10 @@ On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/
 cli `cbmigrate`
 - [Source in Github](https://github.com/couchbaselabs/cbmigrate/blob/main/cmd/mongo/README.md)
 
+Limit
+- Date and decimal types in MongoDB are converted to strings in Couchbase.
+  - Date string is in RFC3339 format.
+- wildcard and indexes with collation are currently not supported.?
+- Compound index involving arrays and objects require specific syntax adaptations.
+- When migrating data from MongoDB time series collections, `cbmigrate` imports data based on the output of the find method. 
+  - This means the data is imported in its raw form, rather than the optimized bucket format MongoDB uses internally for performance.
