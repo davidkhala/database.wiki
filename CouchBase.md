@@ -1,3 +1,7 @@
+# History
+Couchbase (originally called `Membase`) was formed in 2011 by merging Membase (a high-performance key-value store) with CouchDB's indexing and querying capabilities.
+- **Fork**: Over time, Couchbase diverged significantly from Apache CouchDB
+
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
  
