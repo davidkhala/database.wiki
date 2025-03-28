@@ -1,5 +1,2 @@
-# Neon Database
-a serverless open-source alternative to AWS Aurora Postgres
-
-# GreenPlum
-基于流行的PostgreSql之上开发
+- [Neon Database](https://github.com/davidkhala/database/wiki/Neon)
+- [GreenPlum](https://github.com/davidkhala/database/wiki/GreenPlum)
