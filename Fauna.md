@@ -1,9 +1,12 @@
 
 A distributed relational database with a document data model and delivered globally as a cloud API.
 - [DB rank](https://db-engines.com/en/ranking): 156 (Feb 2024)
-# The Future of Fauna
+# Deprecated
+Past
+- Fauna [pocketed](https://fauna.com/blog/funding-to-scale-serverless-data) $27 million in VC funding in 2020
+- Former technical lead at Twitter's database team, Matt Freels, co-founded FaunaDB along with fellow Twitter veteran Evan Weaver, who left in 2023.
 
-Fauna [pocketed](https://fauna.com/blog/funding-to-scale-serverless-data) $27 million in VC funding in 2020
+The Future of Fauna
 > The Fauna service will be ending on May 30, 2025. 
 - cause: Driving broad based adoption of a new operational database that runs as a service globally is very capital intensive.
 - committing to releasing an open source version of Fauna’s core database technology.
