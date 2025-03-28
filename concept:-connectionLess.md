@@ -28,4 +28,7 @@ Add-ons
   - `client-side solution`: unexpected termination of client still leave server-side zombie connection.
 
 
-
+# Common solution practice
+2 tiers connection limit 
+- When a database reaches the soft-limit we start to terminate the idle connections. We continue to accept new connection requests until the hard-limit is reached. If the database reaches the hard limit then we start rejecting new connections.
+- Similar to AWS Lambda approach
