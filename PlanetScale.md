@@ -1,4 +1,4 @@
-# planetscale
+# PlanetScale(https://planetscale.com/): A 37Signals style company
 [DB rank](https://db-engines.com/en/ranking): 141 (Feb 2024)
 
 ## pricing
