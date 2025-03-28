@@ -5,13 +5,12 @@
 
 
 The data revolution along with serverless app revolution, is **ConnectionLess**
-- aka. Data APi
+- aka. Data API
 
 
 # Providers
 - [PlanetScale](https://github.com/davidkhala/database/wiki/PlanetScale)
   - > The main advantage of our [database-js](https://github.com/planetscale/database-js) driver is that it can be used in serverless environments that don't allow traditional database connections.
-
 - [Supabase](https://github.com/davidkhala/database/wiki/Supabase)
 - [Fauna](./Fauna)
 - [NeonDB](https://github.com/davidkhala/database/wiki/Neon)
@@ -19,6 +18,8 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 - Azure Cosmos
   - https://learn.microsoft.com/en-us/rest/api/cosmos-db/cosmosdb-resource-uri-syntax-for-rest
   - https://learn.microsoft.com/en-us/javascript/api/overview/azure/cosmos-readme?view=azure-node-latest
+- [upstash](https://github.com/davidkhala/database/wiki/upstash)
+
 
 Add-ons
 - [A list of software that turns your database into a REST/GraphQL API](https://github.com/dbohdan/automatic-api)
