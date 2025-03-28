@@ -1,5 +1,5 @@
 # ConnectionLess
-
+[Challenge of Serverless: Database Connections](https://upstash.com/blog/serverless-database-connections)
 [From planetscale community discussion](https://github.com/planetscale/discussion/discussions/535#discussioncomment-6981422)
 > For example, with PlanetScale/Supabase/Fauna, you can consider them "connectionless" - connecting pooling isn't an issue, as database queries are made over HTTP! They provide a database as an API.
 
@@ -7,9 +7,12 @@ The main advantage of our [database-js](https://github.com/planetscale/database-
 
 The data revolution along with serverless app revolution, is **ConnectionLess**
 
+
+
+# Providers
 [PlanetScale](https://github.com/davidkhala/databases/wiki/MySQL-compatibles#planetscale)
 
-[Supabase]
+[Supabase](https://github.com/davidkhala/database/wiki/Supabase)
 
 [Fauna](./Fauna)
 
