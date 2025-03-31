@@ -8,3 +8,7 @@
 
 # Blogs
 - [IAM design](https://neo4j.com/blog/enterprise-identity-access-management/)
+
+# Design
+- 有sharding
+- 不支持auto partition，但可以手动partition
