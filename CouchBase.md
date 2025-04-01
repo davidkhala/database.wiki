@@ -9,6 +9,8 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 an embedded, NoSQL JSON-document Style database for your mobile apps.
 - compete with MongoDB Realm
 
+
+
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
  
@@ -19,12 +21,11 @@ Capella Columnar's zero-ETL ingests and transforms JSON data, along with other d
 
 Developers can do more via conversational analytics, without overwhelming the BI team, and metrics can be write-back into Capella source clusters to improve applications and end-user experiences. 
 ## feat: App Services
-
-
 Use App Services as a fully managed backend for your mobile and IoT applications, complete with offline-first support. 
 - Use [Couchbase Lite] as your local embedded database to run apps in offline mode with uninterrupted access to local data.
 - Seamlessly sync data with App Services when devices reconnect to the internet. 
 - Compete with [Atlas Device Sync](https://www.mongodb.com/docs/atlas/device-sdks/web/sync/?msockid=2ce6a8ea7d296bdd16b2bd657c196a2b)
+- Based on Couchbase Sync Gateway
 
 ## Free Tier
 [Announcement: September 9, 2024](https://www.couchbase.com/blog/free-tier-capella-dev-available/)
