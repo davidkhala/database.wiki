@@ -9,12 +9,22 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
  
+## Columnar
+> Capella is the only JSON-native DBaaS for real-time operational and analytic workloads.
+
+Capella Columnar's zero-ETL ingests and transforms JSON data, along with other data sources to analytics-ready columnar format. 
+
+Developers can do more via conversational analytics, without overwhelming the BI team, and metrics can be write-back into Capella source clusters to improve applications and end-user experiences. 
+
 
 ## Free Tier
 [Announcement: September 9, 2024](https://www.couchbase.com/blog/free-tier-capella-dev-available/)
 - After a certain amount of time of inactivity, the cluster will be paused and you will receive a communication. 
 - You can come in and reactivate the cluster at any point. This might take a few minutes.
-- The cluster will be deleted if there is extended period of inactivity (30 days), and of course, you can can create another free tier cluster at any point
+- The cluster will be deleted if there is extended period of inactivity (30 days), and of course, you can create another free tier cluster at any point
+
+Limit
+- Columnar is not available
 
 
 ## Migrate
