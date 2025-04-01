@@ -68,6 +68,11 @@ Unique features compared to license
 - Atlas Stream processing
   - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
 
+### Deprecated: Device SDK
+> As of September 2024, Atlas Device SDKs are deprecated. 
+- Atlas Device SDKs will be removed on September 30, 2025.
+
+
 # History
 - The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
 - In summer of 2016, MongoDB Atlas was announced
