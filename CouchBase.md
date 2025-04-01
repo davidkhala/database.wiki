@@ -21,7 +21,7 @@ Developers can do more via conversational analytics, without overwhelming the BI
 Use App Services as a fully managed backend for your mobile and IoT applications, complete with offline-first support. 
 - Use [Couchbase Lite] as your local embedded database to run apps in offline mode with uninterrupted access to local data.
 - Seamlessly sync data with App Services when devices reconnect to the internet. 
-- Compete with MongoDB Realm Sync
+- Compete with [Atlas Device Sync](https://www.mongodb.com/docs/atlas/device-sdks/web/sync/?msockid=2ce6a8ea7d296bdd16b2bd657c196a2b)
 
 ## Free Tier
 [Announcement: September 9, 2024](https://www.couchbase.com/blog/free-tier-capella-dev-available/)
