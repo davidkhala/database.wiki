@@ -15,7 +15,13 @@ On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/
 Capella Columnar's zero-ETL ingests and transforms JSON data, along with other data sources to analytics-ready columnar format. 
 
 Developers can do more via conversational analytics, without overwhelming the BI team, and metrics can be write-back into Capella source clusters to improve applications and end-user experiences. 
+## feat: App Services
 
+
+Use App Services as a fully managed backend for your mobile and IoT applications, complete with offline-first support. 
+- Use [Couchbase Lite] as your local embedded database to run apps in offline mode with uninterrupted access to local data.
+- Seamlessly sync data with App Services when devices reconnect to the internet. 
+- Compete with MongoDB Realm Sync
 
 ## Free Tier
 [Announcement: September 9, 2024](https://www.couchbase.com/blog/free-tier-capella-dev-available/)
