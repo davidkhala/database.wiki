@@ -9,7 +9,7 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
  
-## Columnar
+## feat: Columnar
 > Capella is the only JSON-native DBaaS for real-time operational and analytic workloads.
 
 Capella Columnar's zero-ETL ingests and transforms JSON data, along with other data sources to analytics-ready columnar format. 
