@@ -36,6 +36,8 @@ Migrate
 - [compatible DB in cloud](https://www.mongodb.com/resources/compare/compare-documentdb-cosmosdb)
 - [AWS Dynamo](https://www.mongodb.com/resources/compare/mongodb-dynamodb)
 - Singlestore
+- [CouchBase](https://github.com/davidkhala/database/wiki/CouchBase)
+- [Couchdb](https://github.com/davidkhala/database/wiki/Couchdb)
 ## Time Series
 Compatibility
 > MongoDB offers sharding, columnar compression, densification, deletes, and gap-filling for time series collections.
