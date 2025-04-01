@@ -5,6 +5,9 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 
 [Link to CouchDB wiki](https://github.com/davidkhala/database/wiki/Couchdb)
 
+# CouchBase Lite
+an embedded, NoSQL JSON-document Style database for your mobile apps.
+- compete with MongoDB Realm
 
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
