@@ -42,6 +42,9 @@ Compatibility
 
 # Products
 
+## Realm
+[MongoDB Realm is a mobile database solution](https://www.geeksforgeeks.org/realm-sync-and-local-cohabitation-in-mongodb/)
+
 
 ## Enterprise Advanced (License)
 
@@ -87,5 +90,5 @@ migration
   - [Briefing video](https://learn.mongodb.com/learn/course/si-architect-mongodb-use-cases/main/mongodb-use-cases?client=partners&page=3)
   - certified partner program: [Tata](https://www.mongodb.com/company/partners/tcs), [ACN](https://www.mongodb.com/company/partners/accenture), [infosys](https://www.mongodb.com/company/partners/infosys) and [capgemini](https://www.mongodb.com/company/partners/capgemini)
 [Industry](https://www.mongodb.com/solutions/industries)
-- 
+
 
