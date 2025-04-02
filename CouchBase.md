@@ -5,9 +5,12 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 
 [Link to CouchDB wiki](https://github.com/davidkhala/database/wiki/Couchdb)
 
-# CouchBase Lite
+# [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
 an embedded, NoSQL JSON-document Style database for your mobile apps.
 - compete with MongoDB Realm
+
+Limit
+- No web (e.g. nodejs) support
 
 
 
