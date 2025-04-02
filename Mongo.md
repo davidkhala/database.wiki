@@ -44,8 +44,6 @@ Compatibility
 
 # Products
 
-## Realm
-[MongoDB Realm is a mobile database solution](https://www.geeksforgeeks.org/realm-sync-and-local-cohabitation-in-mongodb/)
 
 
 ## Enterprise Advanced (License)
@@ -73,7 +71,14 @@ Unique features compared to license
 ### Deprecated: Device SDK
 > As of September 2024, Atlas Device SDKs are deprecated. 
 - Atlas Device SDKs will be removed on September 30, 2025.
+- It is made up of on-device database (Realm) and Atlas Device Sync
+  - Realm will continue to exist as an open source project
 
+#### Realm
+
+[MongoDB Realm is a mobile database solution](https://www.geeksforgeeks.org/realm-sync-and-local-cohabitation-in-mongodb/)
+#### Deprecated: Atlas Device Sync
+entry point for [App Services Authentication and User Management](https://www.mongodb.com/docs/atlas/app-services/users/#std-label-users-and-authentication)
 
 # History
 - The company was established in 2007 by former executives and engineers from DoubleClick, which Google acquired and now uses as the backbone of its advertising products
