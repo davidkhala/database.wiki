@@ -68,6 +68,10 @@ Unique features compared to license
 - Atlas Stream processing
   - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
 
+### Deprecated: Data API
+[announcement](https://www.mongodb.com/blog/post/atlas-data-api-generally-available-connectionless-data-access-over-https)
+> As of September 2024, Atlas Data API and HTTPS Endpoints are deprecated
+- It will be removed on September 30, 2025.
 ### Deprecated: Device SDK
 > As of September 2024, Atlas Device SDKs are deprecated. 
 - Atlas Device SDKs will be removed on September 30, 2025.
@@ -92,6 +96,8 @@ Results of deprecation
 - Authentication Triggers will no longer be executed when user events (for example: login or create) occur.
 - App Services Wire Protocol is also deprecated alongside the Realm SDKs.
 - Data Access Permissions (Rules and Roles)
+
+[Alternative Solutions](https://www.mongodb.com/docs/atlas/app-services/sync/device-sync-deprecation/)
 
 
 
