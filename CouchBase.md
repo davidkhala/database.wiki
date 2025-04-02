@@ -10,7 +10,7 @@ an embedded, NoSQL JSON-document Style database for your mobile apps.
 - compete with MongoDB Realm
 
 Limit
-- No web (e.g. nodejs) support
+- No web (e.g. nodejs, python) support
 
 
 
