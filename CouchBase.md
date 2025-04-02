@@ -12,7 +12,9 @@ an embedded, NoSQL JSON-document Style database for your mobile apps.
 Limit
 - No web (e.g. nodejs, python) support
 
-
+# Couchbase Edge Server
+Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
+- Supports SQL++ queries.
 
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
