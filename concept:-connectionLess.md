@@ -14,7 +14,7 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 - [Supabase](https://github.com/davidkhala/database/wiki/Supabase)
 - [Fauna](./Fauna)
 - [NeonDB](https://github.com/davidkhala/database/wiki/Neon)
-- [MongoDB Atlas Data API announcement](https://www.mongodb.com/blog/post/atlas-data-api-generally-available-connectionless-data-access-over-https)
+- [Deprecated: MongoDB Atlas Data API](https://github.com/davidkhala/database/wiki/Mongo#deprecated-data-api)
 - Azure Cosmos
   - https://learn.microsoft.com/en-us/rest/api/cosmos-db/cosmosdb-resource-uri-syntax-for-rest
   - https://learn.microsoft.com/en-us/javascript/api/overview/azure/cosmos-readme?view=azure-node-latest
