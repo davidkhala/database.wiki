@@ -17,6 +17,9 @@ Limit
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
 - Supports SQL++ queries.
 
+Limit
+- Not for Windows: no any release for win32
+
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
  
