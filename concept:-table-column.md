@@ -1,3 +1,12 @@
+null 值处理
+> 处理NULL值的方法有很多，但任何一种方式都不是很好。大致而言，必须根据对数据的认知对症下药
+- 一种简单快速而有效的解决方案，将包含Null值的行删除
+  - [in spark]
+
+
+
+
+
 # Surrogate key
 A surrogate key is a unique identifier derived from the data itself.
 - It often takes the form of a hashed value of multiple columns that will create a uniqueness constraint for each row.
