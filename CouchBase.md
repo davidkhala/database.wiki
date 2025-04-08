@@ -71,4 +71,5 @@ Limit
 - When migrating data from MongoDB time series collections, `cbmigrate` imports data based on the output of the find method. 
   - This means the data is imported in its raw form, rather than the optimized bucket format MongoDB uses internally for performance.
 
-## [From Oracle](https://objectstorage.ap-singapore-1.oraclecloud.com/n/cn9yc2hk0gzg/b/video/o/[Relational_NoSQL_GetStarted.pdf](https://objectstorage.ap-singapore-1.oraclecloud.com/n/cn9yc2hk0gzg/b/video/o/Relational_NoSQL_GetStarted.pdf))
+## From Oracle
+[White Paper 2023](https://objectstorage.ap-singapore-1.oraclecloud.com/n/cn9yc2hk0gzg/b/video/o/Relational_NoSQL_GetStarted.pdf)
