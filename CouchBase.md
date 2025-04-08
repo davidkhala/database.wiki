@@ -70,3 +70,5 @@ Limit
 - Compound index involving arrays and objects require specific syntax adaptations.
 - When migrating data from MongoDB time series collections, `cbmigrate` imports data based on the output of the find method. 
   - This means the data is imported in its raw form, rather than the optimized bucket format MongoDB uses internally for performance.
+
+## From Oracle
