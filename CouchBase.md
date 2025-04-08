@@ -13,6 +13,17 @@ an embedded, NoSQL JSON-document Style database for your mobile apps.
 Limit
 - No web (e.g. nodejs, python) support
 
+# Couchbase Server
+
+Community Edition
+- Limits
+  - individual cluster sizes to five (5) cluster nodes
+  - No XDCR
+- license: BSL 1.1 ([adopted since Couchbase 7](https://www.couchbase.com/blog/couchbase-adopts-bsl-license))
+  - same with MariaDB
+  
+
+
 # Couchbase Edge Server
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
 - Supports SQL++ queries.
@@ -46,9 +57,9 @@ Limit
 - Columnar is not available
 
 
-## Migrate
+# Migrate
 
-### [From MongoDB](https://www.couchbase.com/blog/migrate-from-mongodb-to-couchbase/)
+## [From MongoDB](https://www.couchbase.com/blog/migrate-from-mongodb-to-couchbase/)
 cli `cbmigrate`
 - [Source in Github](https://github.com/couchbaselabs/cbmigrate/blob/main/cmd/mongo/README.md)
 
