@@ -60,6 +60,13 @@ Limit
 # Migrate
 
 ## [From MongoDB](https://www.couchbase.com/blog/migrate-from-mongodb-to-couchbase/)
+Justification
+- https://cloud.tencent.com/developer/article/1916593
+  - Latency: Couchbase 的所有键值数据检索和处理操作都发生在内存中，从而产生亚毫秒的性能。
+  - All Node Active：所有节点都直接执行查询和写入
+  - MongoDB 的体系结构专注于单节点设置，许多重要功能（如通过 $lookup 函数连接或分组）在多节点和partition配置上表现不佳
+
+
 cli `cbmigrate`
 - [Source in Github](https://github.com/couchbaselabs/cbmigrate/blob/main/cmd/mongo/README.md)
 
