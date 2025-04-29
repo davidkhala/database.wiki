@@ -1,3 +1,7 @@
+[Distribution appointment](https://www.couchbase.com/press-releases/couchbase-appoints-tech-data-asean-and-sva-distribution-as-distributors-in-southeast-asia-and-greater-china/)
+> SVA Distribution will handle the Hong Kong, Taiwan, and Macau markets.
+
+
 
 # History
 Couchbase (originally called `Membase`) was formed in 2011 by merging its high-performance key-value store with CouchDB's indexing and querying capabilities.
