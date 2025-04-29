@@ -1,5 +1,6 @@
 [Distribution appointment](https://www.couchbase.com/press-releases/couchbase-appoints-tech-data-asean-and-sva-distribution-as-distributors-in-southeast-asia-and-greater-china/)
-> SVA Distribution will handle the Hong Kong, Taiwan, and Macau markets.
+> [SVA Distribution](http://www.sva.com.hk/) will handle the Hong Kong, Taiwan, and Macau markets.
+
 
 
 
