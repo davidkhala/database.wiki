@@ -38,7 +38,8 @@ Limit
 
 # Capalla: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
- 
+- > You cannot get an Activation id for personal usage. It means it is not allowed to use PAYG
+
 ## feat: Columnar
 > Capella is the only JSON-native DBaaS for real-time operational and analytic workloads.
 
