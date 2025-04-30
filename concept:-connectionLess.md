@@ -12,7 +12,6 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 - [PlanetScale](https://github.com/davidkhala/database/wiki/PlanetScale)
   - > The main advantage of our [database-js](https://github.com/planetscale/database-js) driver is that it can be used in serverless environments that don't allow traditional database connections.
 - [Supabase](https://github.com/davidkhala/database/wiki/Supabase)
-- [Fauna](./Fauna)
 - [NeonDB](https://github.com/davidkhala/database/wiki/Neon)
 - [Deprecated: MongoDB Atlas Data API](https://github.com/davidkhala/database/wiki/Mongo#deprecated-data-api)
 - Azure Cosmos
