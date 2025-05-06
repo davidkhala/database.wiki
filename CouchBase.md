@@ -80,6 +80,7 @@ Use App Services as a fully managed backend for your mobile and IoT applications
 - After a certain amount of time of inactivity, the cluster will be paused and you will receive a email. 
 - The cluster will be deleted if there is extended period of inactivity (30 days)
 - You can have up to 1 free cluster
+  - 10 GB disk storage, Single node
 
 Limit
 - Columnar is not available
