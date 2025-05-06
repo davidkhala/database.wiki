@@ -23,6 +23,7 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 # Architecture
 Memory First
 - CRUD functionality performed against the memory-resident copy of data. Uncached data is fetched from disk of processing in-memory
+- Async Persistence by default: client processing can also choose to wait for finality
 
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
@@ -41,6 +42,8 @@ Community Edition
 - license: BSL 1.1 ([adopted since Couchbase 7](https://www.couchbase.com/blog/couchbase-adopts-bsl-license))
   - same with MariaDB
   
+## Vector Search
+Available in Capalla UI Search Workbench(??Query Workbench) and Couchbase Server UI
 
 
 # Couchbase Edge Server
@@ -54,9 +57,10 @@ Limit
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
 - > You cannot get an Activation id for personal usage. It means it is not allowed to use PAYG
 
-## Capalla IQ (NL2SQL)
-?? Within the Couchbase Query Workbench
--
+## Capalla iQ (NL2SQL)
+Available in Capalla UI Query Workbench
+- Index Advice based on query in Workbench
+
 
 ## feat: Columnar
 > Capella is the only JSON-native DBaaS for real-time operational and analytic workloads.
