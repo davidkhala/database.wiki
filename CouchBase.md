@@ -10,6 +10,11 @@
 # History
 Couchbase (originally called `Membase`) was formed in 2011 by merging its high-performance key-value store with CouchDB's indexing and querying capabilities.
 - **Fork**: Over time, Couchbase diverged significantly from Apache CouchDB
+- originally known as **Membase**
+- was developed by several leaders of the memcached project
+  - ??provided client protocol compatibility with `memcached`
+
+
 
 [Link to CouchDB wiki](https://github.com/davidkhala/database/wiki/Couchdb)
 - > [One of the parties better rename to sofa, no? ](https://meta.stackoverflow.com/questions/360462/couchbase-couchdb-or-couchbase-lite-which-is-correct) :joy:
@@ -17,7 +22,7 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 
 # Architecture
 Memory First
-- 
+
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
 an embedded, NoSQL JSON-document Style database for your mobile apps.
