@@ -22,6 +22,7 @@ Couchbase (originally called `Membase`) was formed in 2011 by merging its high-p
 
 # Architecture
 Memory First
+- CRUD functionality performed against the memory-resident copy of data. Uncached data is fetched from disk of processing in-memory
 
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
