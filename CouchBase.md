@@ -66,7 +66,10 @@ Available in Capalla UI Query Workbench
 
 features
 - NL2SQL??
-- Index Advice based on query in Workbench??
+- Index Advice
+  - In Capella Query Workbench
+  - ![image](https://github.com/user-attachments/assets/f46ac279-d0a9-4260-8ffe-cfcef28b278e)
+
 - iQ insights: Data Visualizing by AI
   - Similar to Oracle Anlyatic Auto Insights
 
