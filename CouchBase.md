@@ -27,6 +27,7 @@ Memory First
 
 Not Connectionless
 - > Cluster/Bucket references should be reused (e.g. via Singleton or Connection Manager), and not created per request
+- > It is a best practice to ensure the Couchbase connection gets broken or closed cleanly when the application shuts down.
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
 an embedded, NoSQL JSON-document Style database for your mobile apps.
