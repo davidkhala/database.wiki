@@ -47,8 +47,8 @@ Community Edition
   - same with MariaDB
   
 ## Vector Search
-Available in Capalla UI Search Workbench(??Query Workbench) and Couchbase Server UI
-
+Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchbase Server UI
+- ?? how?
 
 # Couchbase Edge Server
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
