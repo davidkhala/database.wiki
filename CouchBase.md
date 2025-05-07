@@ -61,9 +61,14 @@ Limit
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
 - > You cannot get an Activation id for personal usage. It means it is not allowed to use PAYG
 
-## Capalla iQ (NL2SQL)
+## Capalla iQ
 Available in Capalla UI Query Workbench
-- Index Advice based on query in Workbench
+
+features
+- NL2SQL??
+- Index Advice based on query in Workbench??
+- iQ insights: Data Visualizing by AI
+  - Similar to Oracle Anlyatic Auto Insights
 
 
 ## feat: Columnar
@@ -87,7 +92,7 @@ Use App Services as a fully managed backend for your mobile and IoT applications
   - 10 GB disk storage, Single node
 
 Limit
-- Columnar is not available
+- Columnar, Analytics and Eventing modules are not available
 
 
 # Migrate
