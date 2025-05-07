@@ -67,7 +67,7 @@ Available in Capalla UI Query Workbench
 features
 - NL2SQL??
 - Index Advice
-  - In Capella Query Workbench
+  - Collapse as button in middle-right of Capella Query Workbench page
   - ![image](https://github.com/user-attachments/assets/f46ac279-d0a9-4260-8ffe-cfcef28b278e)
 
 - iQ insights: Data Visualizing by AI
