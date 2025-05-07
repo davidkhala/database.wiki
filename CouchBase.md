@@ -45,6 +45,14 @@ Community Edition
   - No XDCR
 - license: BSL 1.1 ([adopted since Couchbase 7](https://www.couchbase.com/blog/couchbase-adopts-bsl-license))
   - same with MariaDB
+
+Enterprise Edition
+- count CPU + Memory
+- yearly subscription model
+- minimum 3 nodes (1 node need special approval)
+  - minimum 4 vCPU per node
+  - minimum 16 GB memory
+- Pricing: Sales driven
   
 ## Vector Search
 Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchbase Server UI
