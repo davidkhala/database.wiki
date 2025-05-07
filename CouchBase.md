@@ -25,9 +25,10 @@ Memory First
 - CRUD functionality performed against the memory-resident copy of data. Uncached data is fetched from disk of processing in-memory
 - Async Persistence by default: client processing can also choose to wait for finality
 
-Not Connectionless (Limit)
+Connectionless or Not
 - > Cluster/Bucket references should be reused (e.g. via Singleton or Connection Manager), and not created per request
 - > It is a best practice to ensure the Couchbase connection gets broken or closed cleanly when the application shuts down.
+- For Connectionless data usage case, use [Couchbase API](https://docs.couchbase.com/server/current/rest-api/rest-intro.html)
 
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
