@@ -26,7 +26,7 @@ Memory First
 - Async Persistence by default: client processing can also choose to wait for finality
 
 Not Connectionless
-- > Cluster references should be reused (e.g. via Singleton or Connection Manager), and not created per request
+- > Cluster/Bucket references should be reused (e.g. via Singleton or Connection Manager), and not created per request
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
 an embedded, NoSQL JSON-document Style database for your mobile apps.
