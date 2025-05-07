@@ -90,6 +90,7 @@ Use App Services as a fully managed backend for your mobile and IoT applications
 - The cluster will be deleted if there is extended period of inactivity (30 days)
 - You can have up to 1 free cluster
   - 10 GB disk storage, Single node
+- It can include up to `Data`, `Query`, `Index`, `Search`(??Create Search Index)
 
 Limit
 - Columnar, Analytics and Eventing modules are not available
