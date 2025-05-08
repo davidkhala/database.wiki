@@ -8,8 +8,8 @@
 
 
 # History
-Couchbase (originally called `Membase`) was formed in 2011 by merging its high-performance key-value store with CouchDB's indexing and querying capabilities.
-- **Fork**: Over time, Couchbase diverged significantly from Apache CouchDB
+CouchBase (originally called `Membase`) was formed in 2011 by merging its high-performance key-value store with CouchDB's indexing and querying capabilities.
+- **Fork**: Over time, CouchBase diverged significantly from Apache CouchDB
 - originally known as **Membase**
 - was developed by several leaders of the memcached project
   - ??provided client protocol compatibility with `memcached`
@@ -27,8 +27,8 @@ Memory First
 
 Connectionless or Not
 - > Cluster/Bucket references should be reused (e.g. via Singleton or Connection Manager), and not created per request
-- > It is a best practice to ensure the Couchbase connection gets broken or closed cleanly when the application shuts down.
-- For Connectionless data usage case, use [Couchbase API](https://docs.couchbase.com/server/current/rest-api/rest-intro.html)
+- > It is a best practice to ensure the CouchBase connection gets broken or closed cleanly when the application shuts down.
+- For Connectionless data usage case, use [CouchBase API](https://docs.couchbase.com/server/current/rest-api/rest-intro.html)
 
 Enterprise ready
 - API很多，以至于对于同一个的任务有几种方式可以达成
@@ -42,13 +42,13 @@ an embedded, NoSQL JSON-document Style database for your mobile apps.
 Limit
 - No web (e.g. nodejs, python) support
 
-# Couchbase Server
+# CouchBase Server
 
 Community Edition
 - Limits
   - individual cluster sizes to five (5) cluster nodes
   - No XDCR
-- license: BSL 1.1 ([adopted since Couchbase 7](https://www.couchbase.com/blog/couchbase-adopts-bsl-license))
+- license: BSL 1.1 ([adopted since CouchBase 7](https://www.couchbase.com/blog/couchbase-adopts-bsl-license))
   - same with MariaDB
 
 Enterprise Edition
@@ -63,7 +63,7 @@ Enterprise Edition
 Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchbase Server UI
 - ?? how?
 
-# Couchbase Edge Server
+# CouchBase Edge Server
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
 - Supports SQL++ queries.
 
@@ -118,7 +118,7 @@ Limit
 ## [From MongoDB](https://www.couchbase.com/blog/migrate-from-mongodb-to-couchbase/)
 Justification
 - https://cloud.tencent.com/developer/article/1916593
-  - Latency: Couchbase 的所有键值数据检索和处理操作都发生在内存中，从而产生亚毫秒的性能。
+  - Latency: CouchBase 的所有键值数据检索和处理操作都发生在内存中，从而产生亚毫秒的性能。
   - All Node Active：所有节点都直接执行查询和写入
   - MongoDB 的体系结构专注于单节点设置，许多重要功能（如通过 $lookup 函数连接或分组）在多节点和partition配置上表现不佳
 
