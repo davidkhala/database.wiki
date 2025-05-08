@@ -63,6 +63,9 @@ Inverted index: an index data structure mapping text or numbers to document
 
 Scoring
 
+Powered by [BLEVE]()
+
+
 # CouchBase Edge Server
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
 - Supports SQL++ queries.
