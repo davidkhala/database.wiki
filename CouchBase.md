@@ -4,17 +4,12 @@
 [Distribution appointment](https://www.couchbase.com/press-releases/couchbase-appoints-tech-data-asean-and-sva-distribution-as-distributors-in-southeast-asia-and-greater-china/)
 > [SVA Distribution](http://www.sva.com.hk/) will handle the Hong Kong, Taiwan, and Macau markets.
 
-
-
-
 # History
 CouchBase (originally called `Membase`) was formed in 2011 by merging its high-performance key-value store with CouchDB's indexing and querying capabilities.
 - **Fork**: Over time, CouchBase diverged significantly from Apache CouchDB
 - originally known as **Membase**
 - was developed by several leaders of the memcached project
   - ??provided client protocol compatibility with `memcached`
-
-
 
 [Link to CouchDB wiki](https://github.com/davidkhala/database/wiki/Couchdb)
 - > [One of the parties better rename to sofa, no? ](https://meta.stackoverflow.com/questions/360462/couchbase-couchdb-or-couchbase-lite-which-is-correct) :joy:
@@ -62,6 +57,11 @@ Enterprise Edition
 ## Vector Search
 Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchbase Server UI
 - ?? how?
+
+## Full text Search
+Inverted index: an index data structure mapping text or numbers to document
+
+Scoring
 
 # CouchBase Edge Server
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
