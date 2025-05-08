@@ -30,6 +30,10 @@ Connectionless or Not
 - > It is a best practice to ensure the Couchbase connection gets broken or closed cleanly when the application shuts down.
 - For Connectionless data usage case, use [Couchbase API](https://docs.couchbase.com/server/current/rest-api/rest-intro.html)
 
+Enterprise ready
+- API很多，以至于对于同一个的任务有几种方式可以达成
+- 对于计算资源的分配和使用（如bucket memory allocation），将权责交给了了客户，提高了透明度和复杂度，因此需要专门的DBA管理
+
 
 # [CouchBase Lite](https://docs.couchbase.com/couchbase-lite/current/index.html)
 an embedded, NoSQL JSON-document Style database for your mobile apps.
