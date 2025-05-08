@@ -17,4 +17,10 @@ Search locates relevant matches and similar categories, ranges, description info
 - e.g. E-commerce websites where users can filter products by category, price, brand, and ratings.
 
 
+# Libs
+[BLEVE](https://github.com/blevesearch/bleve)
+- index lib written in Go
+- Rich set of interfaces
+
+
 
