@@ -20,7 +20,7 @@ Search locates relevant matches and similar categories, ranges, description info
 # Libs
 [BLEVE](https://github.com/blevesearch/bleve)
 - index lib written in Go
-- Rich set of interfaces
+- Support for 20+ languages
 
 
 
