@@ -60,6 +60,11 @@ Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchba
 ![image](https://github.com/user-attachments/assets/70737383-e856-480c-8b45-67fc7740a1bd)
 - [RAG Demo](https://github.com/couchbase-examples/rag-demo)
 
+Access via
+- API (curl)
+- SQL++
+- SDK call
+
 ## Full text Search
 Inverted index: an index data structure mapping text or numbers to document
 
