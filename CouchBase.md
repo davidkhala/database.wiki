@@ -55,8 +55,10 @@ Enterprise Edition
 - Pricing: Sales driven
   
 ## Vector Search
-Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchbase Server UI
-- ?? how?
+Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchbase Server UI??
+- Powered by LangChain and LlamaIndex
+![image](https://github.com/user-attachments/assets/70737383-e856-480c-8b45-67fc7740a1bd)
+- [RAG Demo](https://github.com/couchbase-examples/rag-demo)
 
 ## Full text Search
 Inverted index: an index data structure mapping text or numbers to document
