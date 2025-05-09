@@ -18,7 +18,8 @@ Search locates relevant matches and similar categories, ranges, description info
 
 
 # Libs
-[BLEVE](https://github.com/blevesearch/bleve)
+
+## [BLEVE](https://github.com/blevesearch/bleve)
 - index lib written in Go
 - Support for 20+ languages
 
