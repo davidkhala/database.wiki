@@ -63,7 +63,15 @@ Inverted index: an index data structure mapping text or numbers to document
 
 Scoring
 
-Powered by [BLEVE]()
+Powered by [BLEVE](https://github.com/davidkhala/database/wiki/concept:-full-text-search#bleve)
+
+Query Types
+- Match
+- Query String
+- Geospatial
+- Prefix
+- RegExp
+- Fuzzy 
 
 
 # CouchBase Edge Server
