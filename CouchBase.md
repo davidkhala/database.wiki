@@ -62,6 +62,7 @@ Available in Capalla UI Search Workbench(`{} Data Tools` > `Search`) and Couchba
 Inverted index: an index data structure mapping text or numbers to document
 
 Scoring
+- The Search Service uses the [tf-idf](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) algorithm
 
 Powered by [BLEVE](https://github.com/davidkhala/database/wiki/concept:-full-text-search#bleve)
 
