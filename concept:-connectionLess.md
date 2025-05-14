@@ -22,10 +22,10 @@ The data revolution along with serverless app revolution, is **ConnectionLess**
 
 Add-ons
 - [A list of software that turns your database into a REST/GraphQL API](https://github.com/dbohdan/automatic-api)
-- [serverless-mysql](https://github.com/jeremydaly/serverless-mysql)
+- ~[serverless-mysql](https://github.com/jeremydaly/serverless-mysql)~
   - It still requires you to call `await mysql.end()` to release connection
   - `client-side solution`: unexpected termination of client still leave server-side zombie connection.
-
+- [RESTHeart](https://github.com/SoftInstigate/restheart)
 
 # Common solution practice
 2 tiers connection limit 
