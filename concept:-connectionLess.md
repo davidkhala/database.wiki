@@ -26,6 +26,8 @@ Add-ons
   - It still requires you to call `await mysql.end()` to release connection
   - `client-side solution`: unexpected termination of client still leave server-side zombie connection.
 - [RESTHeart](https://github.com/SoftInstigate/restheart)
+  - a Java backend server that provides REST, GraphQL, and WebSocket APIs
+  - only support MongoDB as data storage.
 
 # Common solution practice
 2 tiers connection limit 
