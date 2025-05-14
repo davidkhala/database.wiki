@@ -134,6 +134,7 @@ Justification
   - All Node Active：所有节点都直接执行查询和写入
   - MongoDB 的体系结构专注于单节点设置，许多重要功能（如通过 $lookup 函数连接或分组）在多节点和partition配置上[表现不佳](https://medium.com/mongodb-performance-tuning/coding-efficient-mongodb-joins-97fe0627751a)
 - https://www.mongodb.com/docs/atlas/device-sdks/deprecation/#std-label-device-sdks-deprecation
+- https://www.mongodb.com/docs/atlas/app-services/data-api/data-api-deprecation/?msockid=2ce6a8ea7d296bdd16b2bd657c196a2b
 
 
 cli `cbmigrate`
