@@ -124,4 +124,6 @@ migration
   - certified partner program: [Tata](https://www.mongodb.com/company/partners/tcs), [ACN](https://www.mongodb.com/company/partners/accenture), [infosys](https://www.mongodb.com/company/partners/infosys) and [capgemini](https://www.mongodb.com/company/partners/capgemini)
 [Industry](https://www.mongodb.com/solutions/industries)
 
+# Limit
+> 原来数据层基于 MongoDB 设计构建的，查询问题不少 ，后面成功迁移到 Elasticsearch 平台上，服务器数据量从15台降低到3台，查询性能还大幅度提升十倍，详细可阅读笔者另一篇文章[《从 MongoDB 迁移到 ES 后，我们减少了80%的服务器》](https://developer.aliyun.com/article/762697?spm=a2c6h.12873581.0.0.16b56ec7NurHaM&groupCode=es)
 
