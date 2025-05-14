@@ -27,6 +27,7 @@ Connectionless or Not
 
 Enterprise ready
 - API很多，以至于对于同一个的任务有几种方式可以达成
+  - [port list](https://docs.couchbase.com/server/current/install/install-ports.html#detailed-port-description)
 - 对于计算资源的分配和使用（如bucket memory allocation），将权责交给了了客户，提高了透明度和复杂度，因此需要专门的DBA管理
 
 
