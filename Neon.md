@@ -1,2 +1,2 @@
-# Neon Database
-a serverless open-source alternative to AWS Aurora Postgres
+# Databricks Neon
+a serverless open-source database alternative to AWS Aurora Postgres
