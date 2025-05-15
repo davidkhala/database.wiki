@@ -9,7 +9,7 @@ CouchBase (originally called `Membase`) was formed in 2011 by merging its high-p
 - **Fork**: Over time, CouchBase diverged significantly from Apache CouchDB
 - originally known as **Membase**
 - was developed by several leaders of the memcached project
-  - ??provided client protocol compatibility with `memcached`
+  - provided client protocol compatibility with `memcached` (by proxy)
 
 [Link to CouchDB wiki](https://github.com/davidkhala/database/wiki/Couchdb)
 - > [One of the parties better rename to sofa, no? ](https://meta.stackoverflow.com/questions/360462/couchbase-couchdb-or-couchbase-lite-which-is-correct) :joy:
@@ -151,3 +151,6 @@ Limit
 
 ## From Oracle
 [White Paper 2023](https://objectstorage.ap-singapore-1.oraclecloud.com/n/cn9yc2hk0gzg/b/video/o/Relational_NoSQL_GetStarted.pdf)
+## From memcached
+[Strategies for Replacing a Memcached Tier with Couchbase 
+Server cluster](https://info.couchbase.com/rs/northscale/images/Couchbase_WP_Dealing_with_Memcached_Challenges.pdf)
