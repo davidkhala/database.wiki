@@ -1,2 +1,4 @@
 https://memcached.org/
-- Sponsored by [cacheforge](https://www.cacheforge.com/)
+- Sponsored by [CacheForge](https://www.cacheforge.com/)
+
+No nodejs sdk for Memcached
