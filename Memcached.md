@@ -3,5 +3,9 @@ https://memcached.org/
 
 Deprecation
 - https://endoflife.date/memcached
-- No nodejs sdk for Memcached\
+- legacy nodejs sdk
+  - https://www.npmjs.com/package/node-memcached
+  - https://www.npmjs.com/package/memcached
+- legacy java sdk
+  - https://mvnrepository.com/artifact/net.spy/spymemcached
 - [Compared to Redis](https://www.cnblogs.com/ExMan/p/10442321.html)
