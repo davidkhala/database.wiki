@@ -81,11 +81,11 @@ Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
 Limit
 - Not for Windows: no any release for win32
 
-# Capalla: DBaaS
+# Capella: DBaaS
 On [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/couchbase.couchbase_capella_dbaas?tab=Overview)
 - > You cannot get an Activation id for personal usage. It means it is not allowed to use PAYG
 
-## Capalla iQ
+## Capella iQ
 Available in Capalla UI Query Workbench
 
 features
