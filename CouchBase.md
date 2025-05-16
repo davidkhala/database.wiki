@@ -5,10 +5,8 @@
 > [SVA Distribution](http://www.sva.com.hk/) will handle the Hong Kong, Taiwan, and Macau markets.
 
 # History
-CouchBase (originally called `Membase`) was formed in 2011 by merging its high-performance key-value store with CouchDB's indexing and querying capabilities.
-- **Fork**: Over time, CouchBase diverged significantly from Apache CouchDB
-- originally known as **Membase**
-- was developed by several leaders of the memcached project
+CouchBase was formed in 2011 by merging Membase and CouchOne
+- Membase was founded by several leaders of the memcached project
   - provided client protocol compatibility with `memcached` (by proxy)
 
 [Link to CouchDB wiki](https://github.com/davidkhala/database/wiki/Couchdb)
