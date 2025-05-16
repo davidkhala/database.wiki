@@ -72,7 +72,8 @@ Scoring
 
 Powered by [BLEVE](https://github.com/davidkhala/database/wiki/concept:-full-text-search#bleve)
 
-
+## Time series
+- https://docs.couchbase.com/cloud/n1ql/n1ql-language-reference/time-series.html
 
 # CouchBase Edge Server
 Couchbase Edge Server is a lightweight REST and sync server for Couchbase Lite
