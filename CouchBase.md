@@ -1,3 +1,5 @@
+[IDC report:Business Value of the Couchbase NoSQL Database](https://info.couchbase.com/rs/302-GJY-034/images/IDC-Business-Value-Report.pdf)
+
 # Partner
 [Academy](https://www.couchbase.com/academy/)
 
