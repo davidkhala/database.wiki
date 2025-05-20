@@ -21,6 +21,7 @@ AI integrations
 Compatibility
 - [SQL to MongoDB Concept Mapping](https://docs.mongodb.com/manual/reference/sql-comparison/)
   - Query API as alternative for SQL
+  - [Atlas SQL Interface](https://www.mongodb.com/products/platform/atlas-sql-interface)
 - JSON Relational Duality by BI Connector
 - [SQL to Aggregation Mapping](https://docs.mongodb.com/manual/reference/sql-aggregation-comparison/)
 
