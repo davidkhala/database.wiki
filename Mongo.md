@@ -67,12 +67,15 @@ Unique features compared to license
 - Atlas Stream processing
   - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
 
-### [Atlas SQL Interface](https://www.mongodb.com/products/platform/atlas-sql-interface)
-> Atlas SQL Interface only supports read operations.
-> You cannot write data to your Atlas cluster with the Atlas SQL Interface.
 
 ### [Atlas Data Federation](https://www.mongodb.com/products/platform/atlas-data-federation)
 > Query, transform, and aggregate data from multiple MongoDB Atlas databases and cloud object storage
+
+#### [Atlas SQL Interface](https://www.mongodb.com/products/platform/atlas-sql-interface)
+> Atlas SQL Interface only supports read operations.
+> You cannot write data to your Atlas cluster with the Atlas SQL Interface.
+- Enabled by having a Data Federation instance
+
 
 ### Deprecated: Data API
 [announcement](https://www.mongodb.com/blog/post/atlas-data-api-generally-available-connectionless-data-access-over-https)
