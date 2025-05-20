@@ -20,8 +20,6 @@ AI integrations
 ## RDBMS
 Compatibility
 - [SQL to MongoDB Concept Mapping](https://docs.mongodb.com/manual/reference/sql-comparison/)
-  - Query API as alternative for SQL
-  - [Atlas SQL Interface](https://www.mongodb.com/products/platform/atlas-sql-interface)
 - JSON Relational Duality by BI Connector
 - [SQL to Aggregation Mapping](https://docs.mongodb.com/manual/reference/sql-aggregation-comparison/)
 
@@ -68,6 +66,11 @@ Unique features compared to license
   - [playbook](https://www.mongodb.com/developer/products/atlas/semantic-search-mongodb-atlas-vector-search/)
 - Atlas Stream processing
   - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
+
+### [Atlas SQL Interface](https://www.mongodb.com/products/platform/atlas-sql-interface)
+> Atlas SQL Interface only supports read operations.
+> You cannot write data to your Atlas cluster with the Atlas SQL Interface.
+
 
 ### Deprecated: Data API
 [announcement](https://www.mongodb.com/blog/post/atlas-data-api-generally-available-connectionless-data-access-over-https)
