@@ -71,12 +71,14 @@ Unique features compared to license
 > Atlas SQL Interface only supports read operations.
 > You cannot write data to your Atlas cluster with the Atlas SQL Interface.
 
+### [Atlas Data Federation](https://www.mongodb.com/products/platform/atlas-data-federation)
+> Query, transform, and aggregate data from multiple MongoDB Atlas databases and cloud object storage
 
 ### Deprecated: Data API
 [announcement](https://www.mongodb.com/blog/post/atlas-data-api-generally-available-connectionless-data-access-over-https)
 > As of September 2024, Atlas Data API and HTTPS Endpoints are deprecated
 - It will be removed on September 30, 2025.
-### Deprecated: Device SDK
+### Deprecated: Atlas Device SDK
 > As of September 2024, Atlas Device SDKs are deprecated. 
 - Atlas Device SDKs will be removed on September 30, 2025.
 - It is made up of on-device database (Realm) and Atlas Device Sync
