@@ -1,6 +1,6 @@
 # Integrated Database Management System (IDMS)
 A powerful database engine that provides both network and relational access
-
+- tags: navigational database
 # Footprint
 - Created by Cullinet. It was acquired by Computer Associates by 1989
 - Today CA IDMS is used as part of IBM z Systems as a high-performance database management system
