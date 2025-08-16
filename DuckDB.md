@@ -9,6 +9,7 @@ DuckDB eliminates the need to load the dataset into a database server, and allow
 
 
 `OLTP <--> SQLite == OLAP <--> DuckDB`
+
 <img width="483" height="175" alt="image" src="https://github.com/user-attachments/assets/5d21f8ec-d0ca-4e33-8360-bfd394911c96" />
 
 
