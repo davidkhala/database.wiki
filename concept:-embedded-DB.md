@@ -12,3 +12,4 @@ An embedded DB is integrated in the application you are developping or executing
 - leveldb
 - Berkeley DB
 - Lightning Memory-Mapped Database (LMDB)
+- Milvus Lite
