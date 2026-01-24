@@ -67,6 +67,9 @@ Unique features compared to license
 - Atlas Stream processing
   - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
 
+### Voyage AI
+
+
 
 ### [Atlas Data Federation](https://www.mongodb.com/products/platform/atlas-data-federation)
 > Query, transform, and aggregate data from multiple MongoDB Atlas databases and cloud object storage
