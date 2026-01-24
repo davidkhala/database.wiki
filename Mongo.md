@@ -68,6 +68,9 @@ Unique features compared to license
   - GA in [May 2, 2024](https://www.mongodb.com/blog/post/introducing-atlas-stream-processing-simplifying-path-reactive-responsive-even-driven-apps)
 
 ### Voyage AI
+connect 
+- [REST API](https://www.mongodb.com/docs/api/doc/atlas-embedding-and-reranking-api/)
+- [python sdk](https://www.mongodb.com/docs/voyageai/api-and-clients/?client-curl-default=curl#python-client)
 
 
 
