@@ -19,3 +19,13 @@ Cassandra 的 schema 不是根据业务实体设计，而是根据查询路径�
 Azure
 - Azure Managed Instance for Apache Cassandra
 - Azure Cosmos DB for Apache Cassandra
+
+# Compete
+
+高写入吞吐 | Kafka + ClickHouse
+-- | --
+分布式 KV | DynamoDB / TiKV
+宽表 | HBase
+全球多活 | CockroachDB / YugabyteDB
+通用 NoSQL | MongoDB
+
