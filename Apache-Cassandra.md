@@ -21,8 +21,9 @@ Azure
 
 # Compete
 
-高写入吞吐 | Kafka + ClickHouse
+需求 | 方案
 -- | --
+高写入吞吐 | Kafka + ClickHouse
 分布式 KV | DynamoDB / TiKV
 宽表 | HBase
 全球多活 | CockroachDB / YugabyteDB
