@@ -1,6 +1,7 @@
+tags: OLTP
 
 # Limit
-De-Normalized
+Denormalization
 - like BigQuery
 - Cassandra 的 schema 不是根据业务实体设计，而是根据查询路径设计。
 - No join
