@@ -1,4 +1,4 @@
-tags: OLTP
+tags: OLTP, 存算绑定
 
 # Limit
 Denormalization
