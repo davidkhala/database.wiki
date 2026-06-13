@@ -19,6 +19,10 @@ Azure
 - Azure Managed Instance for Apache Cassandra
 - Azure Cosmos DB for Apache Cassandra
 
+Amazon Keyspaces: Cassandra‑compatible but not Cassandra
+- 底层是DynamoDB-like 分布式存储，不是LSM Tree
+- 缺失功能：自定义 compaction、二级索引、UDF。Cassandra 4.x
+
 # Compete
 
 需求 | 方案
