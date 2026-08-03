@@ -1,4 +1,5 @@
 - [upstash](https://github.com/davidkhala/database/wiki/upstash)
+- [aiven](https://github.com/davidkhala/database/wiki/aiven)
 # northflank.com
 - Redis, postgres, mysql
 
@@ -9,9 +10,6 @@
 formerly MemSQL
 - Proprietary, cloud-native database 
 - designed for data-intensive applications, HTAP workloads
-
-# Aiven
-[provides data store services](https://github.com/davidkhala/data/wiki/vendor#data-store-service)
 
 # [percona](https://www.percona.com)
 - [Open source](https://github.com/percona)
